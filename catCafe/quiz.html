@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <header class="d-flex align-items-center">
+        <img src="img/logo.png" alt="Logo" class="me-3" style="width: 200px;">
+      <h1 class="mb-0 me-5">Latte Miaucciatto</h1>
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" id="modeSwitch">
+        <label class="form-check-label" for="modeSwitch">🌙</label>
+      </div>
+    </header>
+    <main class="text-center">
+        <nav class="navbar navbar-expand-lg">
+            <div class= "navbar-content">
+              <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Startseite</a>
+                <a class="nav-link"  href="contact.html">Kontakt</a>
+                <a class="nav-link" href="dataSafety.html">Datenschutz</a>
+                <a class="nav-link active" aria-current="page" href="quiz.html">Quiz</a>
+              </div>
+            </div>
+        </nav>
+       <h2 class="m-0 mt-5">Quiz</h2>
+    <div id = "quiz-box"class=" border border-dark w-50  m-auto mt-5 p-5">
+        <section>
+            <p id="question"></p>
+            <div id="answers"></div>
+        </section>
+        <section>
+            <p id="question-sum"></p>
+            <p id="error-message">BITTE WÄHLEN SIE EINE ANTWORT AUS!</p>
+            <div id="button-div">
+            <button id="prev-btn">⬅️</button>
+            <button id="next-btn">➡️</button>
+          </div>
+        </section>
+    </div>
+    <div id="result-box" class="border border-dark w-50  m-auto mt-5 p-5">
+        <div class="icon">
+            <i class="fas fa-crown"></i>
+        </div>
+        <div class="fs-4">Sie haben das Quiz abgeschlossen!</div>
+        <div id="score-text" class="fs-5"></div>
+        <button id="redo">🔁</button>
+    </div>
+    </main>
+      <footer class=" text-dark text-center py-3 mt-5">
+        <p>&copy; 2025    |   Latte Miaucciatto   |   
+          <a href="impressum.html" class="text-decoration-none text-ligt">Impressum</a>
+        </p>
+      </footer>
+</body>
+<script src="quiz.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</html>
