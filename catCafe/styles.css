@@ -1,9 +1,20 @@
 header{
     background-color: #fffaee;
 }
-main{
+html, body {
   height: 100%;
+  margin: 0;
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; 
+}
+
 h1{
     margin-left: 200px;
 }
@@ -34,7 +45,6 @@ form{
     transform: scale(1.1);
 }
 footer{
-    position: sticky;
     bottom: 0;
     width:100%;
     background-color: #fffaee;
@@ -64,4 +74,7 @@ footer{
   }
   .nav-link.dark:hover{
     color:black
+}
+header img{
+  width: 200px;
 }

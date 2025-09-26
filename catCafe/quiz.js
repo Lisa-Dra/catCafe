@@ -85,7 +85,7 @@ let selectedAnswers=[];
 function optionSelected(answer){
     const options = answers.querySelectorAll(".option");
     options.forEach(option => option.classList.remove("selected"));
-
+    
     const selectedAnswer = answer.textContent;
     selectedAnswers[questionNumber] = selectedAnswer;
 

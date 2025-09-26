@@ -12,7 +12,7 @@
     switcher.addEventListener("change", () => {
       const mode = switcher.checked ? "dark" : "light";
       applyTheme(mode);
-      localStorage.setItem("theme", mode); // speichern
+      localStorage.setItem("theme", mode);
     });
   });
   
@@ -22,8 +22,9 @@
       document.body.classList.add("dark");
       document.querySelector("header").classList.add("dark");
       document.querySelector("form")?.classList.add("dark");
-      document.querySelector(".navbar").classList.add("dark");
-      document.querySelectorAll(".nav-link").forEach(navLink =>navLink.classList.add("dark") )
+      document.querySelector("img").src = "img/logo-drk.png";
+      document.querySelector(".navbar")?.classList.add("dark");
+      document.querySelectorAll(".nav-link")?.forEach(navLink =>navLink.classList.add("dark") )
       document.querySelector("footer").classList.add("dark");
       document.getElementById("quiz-box")?.classList.add("dark");
       document.getElementById("result-box")?.classList.add("dark")
@@ -31,8 +32,9 @@
       document.body.classList.remove("dark");
       document.querySelector("header").classList.remove("dark");
       document.querySelector("form")?.classList.remove("dark");
-      document.querySelector(".navbar").classList.remove("dark");
-      document.querySelectorAll(".nav-link").forEach(navLink =>navLink.classList.remove("dark") )
+      document.querySelector(".navbar")?.classList.remove("dark");
+      document.querySelector("img").src = "img/logo.png";
+      document.querySelectorAll(".nav-link")?.forEach(navLink =>navLink.classList.remove("dark") )
       document.querySelector("footer").classList.remove("dark");
       document.getElementById("quiz-box")?.classList.remove("dark");
       document.getElementById("result-box")?.classList.remove("dark");
@@ -42,7 +44,7 @@
 
 
 const openingHour = 10;
-const closingHour = 19;
+const closingHour = 16;
 
 function isCafeOpen() {
   const now = new Date();
@@ -64,7 +66,7 @@ function updateMenu() {
       resLink.href = "reservation.html";
       resLink.id = "reservation";
       resLink.textContent = "Reservierung";
-      nav.appendChild(resLink);
+      nav?.appendChild(resLink);
     }
 
     const phoneInfo = document.getElementById("info");
